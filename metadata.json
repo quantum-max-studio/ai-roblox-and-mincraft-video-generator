@@ -1,0 +1,5 @@
+{
+  "name": "VoxelVideo Gen",
+  "description": "A futuristic generative video studio specializing in Roblox and Minecraft styles using Veo, with image editing capabilities powered by Gemini 2.5 Flash.",
+  "requestFramePermissions": []
+}
